@@ -1,0 +1,21 @@
+name: ismybendingactive
+version: '1.0'
+main: me.unprankable.IsMyBendingActive.IsMyBendingActive
+api-version: '1.21'
+prefix: BlockParty
+authors: [ Unprankable ]
+description: Displays a bossbar showing whether your bending is currently active or inactive with configurable updates and PlaceholderAPI support.
+website: Unprankable.bendinghub.net
+softdepend: [PlaceholderAPI]
+commands:
+  bendbar:
+    description: Toggle your bending status bossbar
+    usage: /bendbar
+    permission: ismybendingactive.toggle
+
+permissions:
+  ismybendingactive.toggle:
+    description: Allows players to toggle their bossbar
+    default: true
+
+
